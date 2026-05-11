@@ -1,0 +1,22 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+.venv/
+env/
+venv/
+ENV/
+
+# uv 相关
+.uv/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 个人配置文件
+.env
+.idea/
+.vscode/
